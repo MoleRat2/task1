@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Controls Demo - Task #1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Task #1</h1>
+            <p>Колосовська Дар'я ПР-4-2</p>
+        </header>
+
+        <div class="ui-control">
+            <h2>1. Radiobutton</h2>
+            <div class="description">
+                Radiobutton - це елемент керування інтерфейсу, який дозволяє користувачам вибрати лише один варіант із групи взаємовиключних. Коли один радіобатон обрано, усі інші в цій групі автоматично знімаються.
+            </div>
+            <div class="example">
+                <label>Оберіть вашу мову програмування:</label>
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <input type="radio" id="js" name="language" value="javascript">
+                        <label for="js">JavaScript</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="python" name="language" value="python">
+                        <label for="python">Python</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="java" name="language" value="java">
+                        <label for="java">Java</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>2. Checkbox</h2>
+            <div class="description">
+                Checkbox - це елемент керування інтерфейсу, який дозволяє користувачам вибирати кілька варіантів зі списку. Кожен чекбокс можна незалежно відмічати або знімати, що забезпечує можливість множинного вибору одночасно.
+            </div>
+            <div class="example">
+                <label>Оберіть ваші скіли:</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="html" name="skills" value="html">
+                        <label for="html">HTML</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="css" name="skills" value="css">
+                        <label for="css">CSS</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="javascript" name="skills" value="javascript">
+                        <label for="javascript">JavaScript</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>3. Text input</h2>
+            <div class="description">
+                Text input - це елемент керування інтерфейсу, який дозволяє користувачам вводити й редагувати текстові дані. Він надає поле, де можна вводити однорядковий текст, наприклад імена, електронні адреси чи пошукові запити.
+            </div>
+            <div class="example">
+                <label for="username">Ім'я користувача:</label><br><br>
+                <input type="text" id="username" placeholder="Введіть ваше ім'я" style="margin-bottom: 15px;">
+                
+                <label for="email">Електронна пошта:</label><br><br>
+                <input type="email" id="email" placeholder="Введіть вашу пошту">
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>4. Tabs</h2>
+            <div class="description">
+                Tabs - це елемент керування інтерфейсу, який організовує вміст у кілька панелей, показуючи лише одну панель за раз. Користувачі можуть натискати на вкладки, щоб перемикатися між різними розділами вмісту.
+            </div>
+            <div class="example">
+                <div class="tabs">
+                    <button class="tab active" onclick="showTab(event, 'tab1')">Home</button>
+                    <button class="tab" onclick="showTab(event, 'tab2')">About</button>
+                    <button class="tab" onclick="showTab(event, 'tab3')">Contact</button>
+                </div>
+                <div id="tab1" class="tab-content">
+                    <p>Це вкладка з основним контентом.</p>
+                </div>
+                <div id="tab2" class="tab-content" style="display: none;">
+                    <p>Це додаткова вкладка.</p>
+                </div>
+                <div id="tab3" class="tab-content" style="display: none;">
+                    <p>Це третя вкладка.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>5. Button</h2>
+            <div class="description">
+                Button - це елемент керування інтерфейсу, який виконує дію після натискання. Кнопки використовуються для відправки форм, переходу між сторінками або виконання певних функцій у додатку.
+            </div>
+            <div class="example">
+                <div class="button-group">
+                    <button class="btn btn-primary" onclick="alert('Основну кнопку натиснено!')">Основна кнопка</button>
+                    <button class="btn btn-secondary" onclick="alert('Другорядну кнопку натиснено!')">Другорядна кнопка</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>6. Text label</h2>
+            <div class="description">
+                Text label - це елемент керування інтерфейсу, який надає описовий текст для інших елементів форми. Лейбли допомагають користувачам зрозуміти, яку інформацію потрібно ввести у поля, та покращують доступність.
+            </div>
+            <div class="example">
+                <label for="sample-input" style="font-weight: bold; color: #1e40af;">Повне ім'я:</label>
+                <input type="text" id="sample-input" placeholder="Введіть ваше повне ім'я" style="margin-top: 8px;">
+                <br><br>
+                <label style="font-size: 0.9rem; color: #6b7280;">Цей лейбл додає інформацію. Треба ввести повне ім'я! :)</label>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>7. Link</h2>
+            <div class="description">
+                Link - це елемент керування інтерфейсу, який дозволяє користувачам переходити на інші сторінки, розділи або ресурси. Посилання зазвичай підкреслюються і змінюють колір при наведенні, щоб показати, що вони клікабельні.
+            </div>
+            <div class="example">
+                <div class="link-examples">
+                    <a href="#" class="link" onclick="alert('Посилання натиснено!')">Перше посилання</a>
+                    <a href="#" class="link" onclick="alert('Друге посилання натиснено!')">Друге посилання</a>
+                    <a href="#" class="link" onclick="alert('Натиснено!')">Трете посилання</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>8. Tooltip</h2>
+            <div class="description">
+                Tooltip - це елемент керування інтерфейсу, який показує додаткову інформацію, коли користувачі наводять курсор або фокусуються на елементі. Підказки надають корисний контекст, не перевантажуючи інтерфейс.
+            </div>
+            <div class="example">
+                <div class="tooltip">Наведіть курсор
+                    <span class="tooltiptext">Це підказка! Вони надають корисний контекст чи інформацію!</span>
+                </div>
+                <br><br>
+                <div class="tooltip">Друга підказка
+                    <span class="tooltiptext">Не перенавантажують інтерфейс!</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>9. Dropdown list</h2>
+            <div class="description">
+                Dropdown list - це елемент керування інтерфейсу, який показує список варіантів у компактному вигляді. При натисканні він розгортається, щоб показати всі доступні варіанти, дозволяючи вибрати один із них.
+            </div>
+            <div class="example">
+                <label for="country">Оберіть країну:</label><br><br>
+                <select id="country" onchange="alert('Обрано: ' + this.value)">
+                    <option value="">Оберіть країну</option>
+                    <option value="us">США</option>
+                    <option value="nl">Нідерланди</option>
+                    <option value="ca">Канада</option>
+                    <option value="ua">Україна</option>
+                    <option value="de">Німеччина</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="ui-control">
+            <h2>10. Data grid</h2>
+            <div class="description">
+                Data grid - це елемент керування інтерфейсу, який відображає дані у структурованій табличній формі з рядками й стовпцями. Він дозволяє користувачам переглядати, сортувати та зручно працювати з великими обсягами організованої інформації.
+            </div>
+            <div class="example">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>John Doe</td>
+                            <td>john@gmail.com</td>
+                            <td>Data Engineer</td>
+                            <td>Active</td>
+                        </tr>
+                        <tr>
+                            <td>002</td>
+                            <td>Jane Smith</td>
+                            <td>jane@gmail.com</td>
+                            <td>Designer</td>
+                            <td>Active</td>
+                        </tr>
+                        <tr>
+                            <td>003</td>
+                            <td>Mike Johnson</td>
+                            <td>mike@gmail.com</td>
+                            <td>Manager</td>
+                            <td>Inactive</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(evt, tabName) {
+            var i, tabcontent, tabs;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tabs = document.getElementsByClassName("tab");
+            for (i = 0; i < tabs.length; i++) {
+                tabs[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
